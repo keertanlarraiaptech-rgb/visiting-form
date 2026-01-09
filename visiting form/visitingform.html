@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitor Entry Form</title>
+    <link rel="stylesheet" href="./visitingform.css">
+</head>
+
+<body>
+
+    <div class="full-pageJK">
+
+        <div class="main-divJK">
+            <form>
+                <h2 class="h2JK">Visitor Registration</h2>
+                <p class="pJK">Please fill out the form below to check-in.</p>
+
+                <div class="input-groupJK">
+                    <label for="name.j.">Full Name</label>
+                    <input type="text" id="name.j." placeholder="Ahmed ali" required>
+                </div>
+
+                <div class="input-groupJK">
+                    <label for="email.j.">Email Address</label>
+                    <input type="email" id="email.j." placeholder="aptech@example.com" required>
+                </div>
+
+                <div class="rowjk">
+                    <div class="input-groupJK">
+                        <label for="phone.j.">Phone Number</label>
+                        <input type="tel" id="phone.j." placeholder="+92 302 2779945" required>
+                    </div>
+                    <div class="input-groupJK">
+                        <label for="date.j.">Date of Visit</label>
+                        <input type="date" id="date.j." required>
+                    </div>
+                </div>
+
+                <div class="input-groupJK">
+                    <label>Gender</label>
+                    <div class="gender-options">
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="male" required> Adult
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="female"> Juvenile
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="other"> Child
+                        </label>
+                    </div>
+                </div>
+                <button class="submit-btnJK">Register Visit</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>
